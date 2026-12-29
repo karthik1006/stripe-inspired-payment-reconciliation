@@ -1,0 +1,8 @@
+data/
+__pycache__/
+*.sqlite
+.DS_Store
+.venv/
+exceptions.csv
+discrepancies.csv
+dashboard.html
